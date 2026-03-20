@@ -1,0 +1,35 @@
+'core':
+    'workspace_id':
+        'dev': 'd31cd03a-0e88-4812-9ee1-88089359c041'
+        'test': 'da759b2e-3a5a-4fbe-a0ca-6cbd06ec63c4'
+        'prod': '9454ed1f-c864-484d-b3d4-406b22dd0bbb'
+    'repository_directory':
+        'dev': '.'
+        'test': '.'
+        'prod': '.'
+    'item_types_in_scope':
+        'dev':
+        - 'Lakehouse'
+        - 'Notebook'
+        - 'DataPipeline'
+        - 'SemanticModel'
+        - 'Report'
+        'test':
+        - 'VariableLibrary'
+        - 'Lakehouse'
+        - 'Notebook'
+        - 'DataPipeline'
+        - 'SemanticModel'
+        - 'Report'
+        'prod':
+        - 'VariableLibrary'
+        - 'Lakehouse'
+        - 'Notebook'
+        - 'DataPipeline'
+        - 'SemanticModel'
+        - 'Report'
+    'parameter':
+        'dev': 'parameter.yml'
+        'test': 'parameter.yml'
+        'prod': 'parameter.yml'
+    'features': 'enable_shortcut_publish'

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "Build 02 Gold Tables",
+    "description": ""
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "60c2c4ab-b848-bb26-4cc9-08cf97328974"
+  }
+}

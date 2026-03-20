@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "Build 01 Silver Tables",
+    "description": ""
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f922eb6c-4bcd-8b12-4392-61e5a54c5d9d"
+  }
+}
